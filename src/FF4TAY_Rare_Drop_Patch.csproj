@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>FF4TAY_Rare_Drop_Patch</AssemblyName>
+    <RootNamespace>RareDropPatcher</RootNamespace>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Authors>Hakuhiro</Authors>
+    <Description>100% rare item drop patcher for FINAL FANTASY IV: THE AFTER YEARS.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="background.png" />
+    <Resource Include="icon.ico" />
+  </ItemGroup>
+</Project>
